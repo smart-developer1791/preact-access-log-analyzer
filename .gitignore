@@ -7,6 +7,9 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Allow sample log for the application to work
+!public/sample-access.log
+
 node_modules
 dist
 dist-ssr
